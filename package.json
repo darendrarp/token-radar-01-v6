@@ -1,0 +1,1 @@
+{"description":"A token-radar-01 entry: a dashboard ranking pre-token protocols by implied launch value (ridge launch curve x token odds), each with a ten-step costed farm plan and break-evens.","engines":{"node":">=22"},"name":"token-radar-01-v6","private":true,"type":"module","version":"6.0.0"}
